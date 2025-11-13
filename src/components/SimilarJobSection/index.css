@@ -1,0 +1,10 @@
+.similarList {
+  display: flex;
+  flex-direction: column;
+  width: 400px;
+  background-color: #272727;
+  padding: 20px;
+  border-radius: 10px;
+  margin-right: 50px;
+  margin-bottom: 10px;
+}

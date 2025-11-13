@@ -1,0 +1,24 @@
+.profileBg {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/profile-bg.png');
+  padding: 20px;
+  background-size: cover;
+  width: 400px;
+  height: 250px;
+  border-radius: 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  
+}
+.profileImg {
+  width: 50px;
+}
+.profileName {
+  color: #6366f1;
+}
+.profileDta {
+  color: #7e858e;
+}
+.hr {
+  color: white;
+}

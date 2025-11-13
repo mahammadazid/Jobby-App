@@ -1,0 +1,26 @@
+.navContainer {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  padding-left: 50px;
+  padding-right: 50px;
+  background-color: #272727;
+}
+.ul {
+  list-style-type: none;
+  display: flex;
+  flex-direction: row;
+}
+.li {
+  margin-right: 30px;
+}
+.logo {
+  width: 100px;
+  margin-top: 10px;
+  margin-bottom: 0px;
+}
+.logOutBtn {
+  width: 80px;
+}

@@ -1,0 +1,11 @@
+.skillList {
+  margin-right: 200px;
+  margin-bottom: 50px;
+  display: flex;
+  flex-direction: row;
+}
+.skillImage {
+  width: 100px;
+  height: 100px;
+  margin-right: 10px;
+}

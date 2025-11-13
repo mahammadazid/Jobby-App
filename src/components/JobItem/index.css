@@ -1,0 +1,52 @@
+.starContainer {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+.star {
+  width: 20px;
+  height: 20px;
+}
+.companyImg {
+  width: 80px;
+  height: 80px;
+  margin-right: 10px;
+}
+.jobKard {
+  background-color: #272727;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  padding: 20px;
+}
+.title {
+  font-size: 20px;
+}
+.tns {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+.locationContainer {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin-right: 10px;
+}
+.internshipContainer {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+.internshipAndLocationContainer {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+.internshipSalaryAndLocationContainer {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+.Description {
+  font-size: 20px;
+}

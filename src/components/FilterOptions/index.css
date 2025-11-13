@@ -1,0 +1,12 @@
+ul {
+  list-style-type: none;
+  display: flex;
+  flex-direction: column;
+}
+label {
+  width: 130px;
+}
+li {
+  display: flex;
+  flex-direction: row;
+}

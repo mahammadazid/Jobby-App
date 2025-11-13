@@ -1,0 +1,49 @@
+.detailsDataBg {
+  background-color: #000000;
+  min-height: 100vh;
+  background-size: cover;
+}
+.upperKard {
+  background-color: #272727;
+  padding: 50px;
+
+  border-radius: 10px;
+}
+.linkAndDescContainer {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+.linkIcon {
+  margin-left: 5px;
+}
+.linkContainer {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+.ulSkill {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+.lifeAtCompany {
+  display: flex;
+  flex-direction: row;
+}
+.lifeAtCompanyImage {
+  margin-left: 20px;
+  width: 800px;
+}
+.similarProjectContainer {
+  margin-top: 50px;
+}
+.Kard {
+  padding: 50px;
+}
+.similarJobUl {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+}

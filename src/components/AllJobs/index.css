@@ -1,0 +1,26 @@
+.searchIconContainer {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+.searchIcon {
+  margin-bottom: 20px;
+  background-color: #272727;
+  width: 30px;
+  height: 30px;
+  padding: 8px;
+  border-top-right-radius: 5px;
+  border-bottom-right-radius: 5px;
+  border: solid #64748b 1px;
+}
+input {
+  border-top-right-radius: 0px;
+  border-bottom-right-radius: 0px;
+}
+.main {
+  display: flex;
+  flex-direction: row;
+}
+.search {
+  background-color: transparent;
+}

@@ -1,0 +1,14 @@
+.jobsBg {
+  background-color: #000000;
+  min-height: 100vh;
+}
+.jobsBottom {
+  padding: 20px;
+  padding-left: 50px;
+  padding-right: 50px;
+  display: flex;
+  flex-direction: row;
+}
+.left {
+  margin-right: 100px;
+}
